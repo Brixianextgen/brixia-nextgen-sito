@@ -408,6 +408,7 @@ background:linear-gradient(90deg,rgba(5,8,15,.92) 0%,rgba(10,37,82,.72) 45%,rgba
 .ev.ph-q{border-style:dashed}
 .ev.ph-f,.ev.ph-c,.ev.ph-r{background:var(--cta);border-color:var(--cta);color:#0A1730;font-weight:700}
 .ev .sx{font:700 10px/1 var(--mono);padding:3px 5px;border-radius:999px;color:#fff;background:#6B778C}
+.ev .tt-new{font:800 10px/1 var(--mono);font-style:normal;letter-spacing:.08em;padding:3px 6px;border-radius:999px;background:#0A1730;color:#FFE100;box-shadow:0 0 0 1px #FFE100 inset}
 .sx.m{background:#1652B0}.sx.f{background:#E0457B}.sx.mf{background:#5B4BB7}
 .tt2-leg{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:14px;font-size:13px;color:var(--muted)}
 .tt2-leg .ev{padding-right:9px;color:var(--fg)}.tt2-leg .ev.ph-f{color:#0A1730}
@@ -1374,19 +1375,19 @@ section[id]{scroll-margin-top:108px}
   var EV={
     r100:["100 m","100 m","100 m"],r100x:["100 m extra","100 m Extra","100 m extra"],r200:["200 m","200 m","200 m"],r400:["400 m","400 m","400 m"],r800:["800 m","800 m","800 m"],r1500:["1500 m","1500 m","1500 m"],
     h100:["100 m hs","100 m Hürden","100 m hurdles"],h110:["110 m hs","110 m Hürden","110 m hurdles"],h400:["400 m hs","400 m Hürden","400 m hurdles"],st:["2000 m siepi","2000 m Hindernis","2000 m steeplechase"],
-    mar:["5000 m marcia","5000 m Gehen","5000 m race walk"],ril:["Staffetta 4x100","4x100-m-Staffel","4x100 m relay"],
+    mar:["5000 m marcia","5000 m Gehen","5000 m race walk"],ril:["Staffetta 4x100","4x100-m-Staffel","4x100 m relay"],mix4:["Staffetta 4x400 mista","4x400-m-Mixed-Staffel","4x400 m mixed relay"],
     asta:["Asta","Stabhochsprung","Pole vault"],alto:["Alto","Hochsprung","High jump"],lungo:["Lungo","Weitsprung","Long jump"],triplo:["Triplo","Dreisprung","Triple jump"],
     peso:["Peso","Kugelstoßen","Shot put"],disco:["Disco","Diskuswurf","Discus"],giav:["Giavellotto","Speerwurf","Javelin"],mart:["Martello","Hammerwurf","Hammer"],rit:["Ritrovo","Treffpunkt","Meeting point"],cer:["Cerimonia di apertura","Eröffnungsfeier","Opening ceremony"]
   };
   var LI={it:0,de:1,en:2};
   var CH={runs:["r100","r200","r400","r800","r1500","h100","h110","h400","st","mar","ril"],jumps:["asta","alto","lungo","triplo"],throws:["peso","disco","giav","mart"]};
-  var TT=[["07:45","rit","M/F","r"],["09:00","mar","M/F","q"],["09:00","asta","M","q"],["09:00","mart","F","q"],["09:15","disco","F","q"],["09:15","triplo","F","q"],["09:30","alto","M","q"],["09:40","h110","M","q"],["10:00","h100","F","q"],["10:00","peso","F","q"],["10:15","cer","M/F","c"],["10:35","disco","M","q"],["10:45","lungo","M","q"],["10:45","r100","F","b"],["10:50","r100x","F","b"],["11:00","mart","M","q"],["11:00","r100","M","b"],["11:10","r100x","M","b"],["11:25","r1500","F","b"],["11:30","asta","F","q"],["11:30","r1500","M","b"],["11:45","peso","M","q"],["11:45","r400","F","b"],["11:50","lungo","F","q"],["12:00","r400","M","b"],["12:00","alto","F","q"],["12:00","giav","F","q"],["12:10","st","M","b"],["12:25","st","F","b"],["12:45","r200","F","b"],["12:55","r200","M","b"],["13:15","h400","F","b"],["13:20","triplo","M","q"],["13:20","giav","M","q"],["13:30","h400","M","b"],["13:45","r800","F","b"],["13:55","r800","M","b"],["14:10","ril","F","f"],["14:20","ril","M","f"]];
+  var TT=[["07:45","rit","M/F","r"],["09:00","mar","M/F","q"],["09:00","asta","M","q"],["09:00","mart","F","q"],["09:15","disco","F","q"],["09:15","triplo","F","q"],["09:30","alto","M","q"],["09:40","h110","M","q"],["10:00","h100","F","q"],["10:00","peso","F","q"],["10:15","cer","M/F","c"],["10:35","disco","M","q"],["10:45","lungo","M","q"],["10:45","r100","F","b"],["10:50","r100x","F","b"],["11:00","mart","M","q"],["11:00","r100","M","b"],["11:10","r100x","M","b"],["11:25","r1500","F","b"],["11:30","asta","F","q"],["11:30","r1500","M","b"],["11:45","peso","M","q"],["11:45","r400","F","b"],["11:50","lungo","F","q"],["12:00","r400","M","b"],["12:00","alto","F","q"],["12:00","giav","F","q"],["12:10","st","M","b"],["12:25","st","F","b"],["12:45","r200","F","b"],["12:55","r200","M","b"],["13:15","h400","F","b"],["13:20","triplo","M","q"],["13:20","giav","M","q"],["13:30","h400","M","b"],["13:45","r800","F","b"],["13:55","r800","M","b"],["14:10","ril","F","f"],["14:20","ril","M","f"],["14:35","mix4","M/F","f",1]];
   var flt="all";
   function renderProg(){
     var i=LI[cur],t=T[cur];
     Object.keys(CH).forEach(function(k){document.getElementById("chips-"+k).innerHTML=CH[k].map(function(e){var n=EV[e][i];if(e==="h100")n+=" (F)";if(e==="h110")n+=" (M)";return "<span>"+n+"</span>";}).join("");});
     var g=[],last=null;TT.forEach(function(r){if(flt!=="all"&&r[2].indexOf(flt)<0)return;if(!last||last.t!==r[0]){last={t:r[0],e:[]};g.push(last);}last.e.push(r);});
-    document.getElementById("tt-body").innerHTML=g.map(function(s){return '<div class="slot"><time>'+s.t+'</time><div class="evs">'+s.e.map(function(r){var sx=r[2]==="M/F"?"mf":r[2].toLowerCase();return '<span class="ev ph-'+r[3]+'" title="'+esc(t["ph."+r[3]])+'">'+EV[r[1]][i]+'<b class="sx '+sx+'">'+r[2]+'</b></span>';}).join("")+'</div></div>';}).join("");
+    document.getElementById("tt-body").innerHTML=g.map(function(s){return '<div class="slot"><time>'+s.t+'</time><div class="evs">'+s.e.map(function(r){var sx=r[2]==="M/F"?"mf":r[2].toLowerCase();return '<span class="ev ph-'+r[3]+'" title="'+esc(t["ph."+r[3]])+'">'+EV[r[1]][i]+(r[4]?'<i class="tt-new">NEW</i>':'')+'<b class="sx '+sx+'">'+r[2]+'</b></span>';}).join("")+'</div></div>';}).join("");
     document.getElementById("tt-leg").innerHTML=["b","q","f"].map(function(k){return '<span class="ev ph-'+k+'">'+esc(t["ph."+k])+'</span>';}).join("")+'<span class="lg-sx"><b class="sx m">M</b> '+esc(t["tt.m"])+'</span><span class="lg-sx"><b class="sx f">F</b> '+esc(t["tt.f"])+'</span>';
   }
   document.querySelectorAll(".filter button").forEach(function(b){b.addEventListener("click",function(){flt=b.dataset.f;document.querySelectorAll(".filter button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});renderProg();});});
