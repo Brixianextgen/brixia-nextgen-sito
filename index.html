@@ -282,6 +282,7 @@ section.wa .wrap{position:relative}
 .vm img{display:block;width:100%;height:auto}
 .vm-pin{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;border:3px solid #fff;background:#FF2035;color:#fff;font:800 15px/1 var(--display);font-style:italic;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.45);transition:transform .15s,background .15s}
 .vm-pin:hover,.vm-pin.on{transform:translate(-50%,-50%) scale(1.2);background:#FFE100;color:#0A1730}
+.vm-pin.vm-sm{width:24px;height:24px;font-size:11px;border-width:2px}
 .vm-pin.vm-vip{background:#0A1730;border-color:#FFE100;color:#FFE100;font-size:13px}
 .vm-leg li.vip b{background:#0A1730;color:#FFE100;box-shadow:0 0 0 2px #FFE100 inset}
 .vm-leg{grid-template-columns:1fr}
@@ -306,7 +307,7 @@ section.wa .wrap{position:relative}
 .wx-days div b{color:#fff}
 .wx-race{margin:10px 0 0;padding:8px 10px;border-radius:8px;background:#FFE100;color:#0A1730;font-weight:700;font-size:13px}
 .wx-src{margin:10px 0 0;font-size:11px;color:#97A3B9}.wx-src a{color:#97A3B9}
-@media (max-width:900px){.venue{grid-template-columns:1fr}.vm-pin{width:28px;height:28px;font-size:13px;border-width:2px}}
+@media (max-width:900px){.venue{grid-template-columns:1fr}.vm-pin{width:28px;height:28px;font-size:13px;border-width:2px}.vm-pin.vm-sm{width:20px;height:20px;font-size:10px}}
 /* Natale */
 .xmas{background:radial-gradient(800px 260px at 50% 110%,rgba(255,225,0,.12),transparent 70%),linear-gradient(180deg,#071330 0%,#0C2150 70%,#10285e 100%)}
 .xm-gar{position:absolute;left:0;top:0;width:100%;height:150px;z-index:1}
@@ -1030,7 +1031,7 @@ section[id]{scroll-margin-top:108px}
         <div class="vm-main">
         <figure class="vm">
           <img src="img/impianto-aereo.jpg" alt="Vista aerea della Zona Sportiva Sud di Bressanone" data-i18n-aria="area.alt" width="910" height="665" loading="lazy">
-          <button type="button" class="vm-pin" data-a="1" style="left:25.3%;top:43.6%" aria-label="1">1</button><button type="button" class="vm-pin" data-a="2" style="left:43.4%;top:53.4%" aria-label="2">2</button><button type="button" class="vm-pin" data-a="3" style="left:56.6%;top:68.4%" aria-label="3">3</button><button type="button" class="vm-pin" data-a="4" style="left:50.5%;top:61.0%" aria-label="4">4</button><button type="button" class="vm-pin" data-a="5" style="left:56.5%;top:48.0%" aria-label="5">5</button><button type="button" class="vm-pin" data-a="6" style="left:75.7%;top:49.0%" aria-label="6">6</button><button type="button" class="vm-pin" data-a="7" style="left:64.6%;top:56.7%" aria-label="7">7</button><button type="button" class="vm-pin" data-a="8" style="left:46.7%;top:77.4%" aria-label="8">8</button><button type="button" class="vm-pin" data-a="9" style="left:50.2%;top:83%" aria-label="9">9</button><button type="button" class="vm-pin" data-a="10" style="left:53.7%;top:88.6%" aria-label="10">10</button><button type="button" class="vm-pin vm-vip" data-a="11" style="left:40.9%;top:73.7%" aria-label="11">11</button>
+          <button type="button" class="vm-pin" data-a="1" style="left:25.3%;top:43.6%" aria-label="1">1</button><button type="button" class="vm-pin" data-a="2" style="left:43.4%;top:53.4%" aria-label="2">2</button><button type="button" class="vm-pin" data-a="3" style="left:56.6%;top:68.4%" aria-label="3">3</button><button type="button" class="vm-pin" data-a="4" style="left:50.5%;top:61.0%" aria-label="4">4</button><button type="button" class="vm-pin" data-a="5" style="left:56.5%;top:48.0%" aria-label="5">5</button><button type="button" class="vm-pin" data-a="6" style="left:75.7%;top:49.0%" aria-label="6">6</button><button type="button" class="vm-pin" data-a="7" style="left:64.6%;top:56.7%" aria-label="7">7</button><button type="button" class="vm-pin vm-sm" data-a="8" style="left:46.3%;top:75.9%" aria-label="8">8</button><button type="button" class="vm-pin vm-sm" data-a="9" style="left:49.3%;top:79.8%" aria-label="9">9</button><button type="button" class="vm-pin vm-sm" data-a="10" style="left:52.3%;top:83.6%" aria-label="10">10</button><button type="button" class="vm-pin vm-vip" data-a="11" style="left:40.9%;top:73.7%" aria-label="11">11</button>
           <figcaption class="vm-attr">Immagini © Google</figcaption>
         </figure>
           <div class="wx" id="wx" aria-live="polite">
