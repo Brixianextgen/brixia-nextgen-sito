@@ -558,6 +558,7 @@ section.xmas{padding:0;margin:0}
 .dls>span::before{content:"↓";font-weight:900;font-size:17px}
 .dls a{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid var(--line);border-radius:var(--radius);color:var(--fg);text-decoration:none;font:700 14px/1 var(--mono);transition:border-color .2s}
 .dls a:hover{border-color:var(--fg)}
+.dls .flag{width:18px;height:12px;border-radius:2px;flex:0 0 auto;box-shadow:0 0 0 1px rgba(10,23,48,.18);display:block}
 .dls small{font:700 10px/1 var(--mono);letter-spacing:.06em;padding:3px 5px;border-radius:4px;background:var(--fg);color:var(--bg)}
 .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,32px)}
 .info-grid article{display:grid;gap:12px;align-content:start;min-width:0}
@@ -972,7 +973,7 @@ section[id]{scroll-margin-top:108px}
         <div>
           <h3 data-i18n-html="tt.title">Orario gare 2027</h3>
           <p data-i18n-html="tt.lede">Programma orario del III Brixia Next Gen, domenica 30 maggio 2027: la nuova <strong>4x400 mista</strong> chiude le gare, alle 14:45 la premiazione delle squadre.</p>
-          <div class="dls"><span data-i18n="tt.dl">Scarica il programma orario</span><a href="docs/Brixia_Next_Gen_2027_Programma_orario.pdf" target="_blank" rel="noopener" lang="it">IT<small>PDF</small></a><a href="docs/Brixia_Next_Gen_2027_Zeitplan_DE.pdf" target="_blank" rel="noopener" lang="de">DE<small>PDF</small></a><a href="docs/Brixia_Next_Gen_2027_Timetable_EN.pdf" target="_blank" rel="noopener" lang="en">EN<small>PDF</small></a></div>
+          <div class="dls"><span data-i18n="tt.dl">Scarica il programma orario</span><a href="docs/Brixia_Next_Gen_2027_Programma_orario.pdf" target="_blank" rel="noopener" lang="it"><svg class="flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></svg>IT<small>PDF</small></a><a href="docs/Brixia_Next_Gen_2027_Zeitplan_DE.pdf" target="_blank" rel="noopener" lang="de"><svg class="flag" viewBox="0 0 5 3" aria-hidden="true"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#DD0000"/><rect y="2" width="5" height="1" fill="#FFCE00"/></svg>DE<small>PDF</small></a><a href="docs/Brixia_Next_Gen_2027_Timetable_EN.pdf" target="_blank" rel="noopener" lang="en"><svg class="flag" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="fgbd1"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#fgbd1)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg>EN<small>PDF</small></a></div>
         </div>
         <div class="filter" role="group" aria-label="Filtro">
           <button type="button" id="f-all" data-f="all" aria-pressed="true" data-i18n="tt.all">Tutte</button>
@@ -990,7 +991,7 @@ section[id]{scroll-margin-top:108px}
       <div class="sec-head">
         <h2 data-i18n="info.title">Come funziona</h2>
         <p data-i18n="info.lede">Regole principali e informazioni pratiche dal regolamento ufficiale 2027.</p>
-        <div class="dls"><span data-i18n="info.dl">Scarica il regolamento</span><a href="docs/Brixia_Next_Gen_2027_Regolamento.pdf" target="_blank" rel="noopener" lang="it">IT<small>PDF</small></a><a href="docs/Brixia_Next_Gen_2027_Ausschreibung_DE.pdf" target="_blank" rel="noopener" lang="de">DE<small>PDF</small></a><a href="docs/Brixia_Next_Gen_2027_Rules_EN.pdf" target="_blank" rel="noopener" lang="en">EN<small>PDF</small></a></div>
+        <div class="dls"><span data-i18n="info.dl">Scarica il regolamento</span><a href="docs/Brixia_Next_Gen_2027_Regolamento.pdf" target="_blank" rel="noopener" lang="it"><svg class="flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></svg>IT<small>PDF</small></a><a href="docs/Brixia_Next_Gen_2027_Ausschreibung_DE.pdf" target="_blank" rel="noopener" lang="de"><svg class="flag" viewBox="0 0 5 3" aria-hidden="true"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#DD0000"/><rect y="2" width="5" height="1" fill="#FFCE00"/></svg>DE<small>PDF</small></a><a href="docs/Brixia_Next_Gen_2027_Rules_EN.pdf" target="_blank" rel="noopener" lang="en"><svg class="flag" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="fgbd2"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#fgbd2)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg>EN<small>PDF</small></a></div>
       </div>
       <div class="info-grid">
         <article>
